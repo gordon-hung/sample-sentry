@@ -1,6 +1,6 @@
 ﻿using CorrelationId;
 
-namespace GHLearning.SentrySample.WebApi.Middlewares;
+namespace SampleSentry.WebApi.Middlewares;
 
 public class SentryMiddleware(RequestDelegate next)
 {

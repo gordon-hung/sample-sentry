@@ -1,0 +1,6 @@
+@SampleSentry.WebApi_HostAddress = http://localhost:5179
+
+GET {{SampleSentry.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

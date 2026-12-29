@@ -2,7 +2,7 @@
 
 using CorrelationId.Abstractions;
 
-namespace GHLearning.SentrySample.WebApi.Correlations;
+namespace SampleSentry.WebApi.Correlations;
 
 internal sealed class CustomCorrelationIdProvider() : ICorrelationIdProvider
 {

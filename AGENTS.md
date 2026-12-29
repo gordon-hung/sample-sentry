@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-sentry-sample**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **sample-sentry**.
 
 ## Read the README first
 
@@ -15,13 +15,13 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-sentry-sample`
-- Solution: `GHLearning.SentrySample.sln`
+- GitHub: `gordon-hung/sample-sentry`
+- Solution: `SampleSentry.sln`
 - Target framework: .NET 11 (`net11.0`), defined in the project file.
-- Root namespace: `GHLearning.*`. Keep namespaces aligned with project and folder names.
+- Root namespace: `SampleSentry.*`. Keep namespaces aligned with project and folder names.
 - Projects:
-  - `src/GHLearning.SentrySample.WebApi/GHLearning.SentrySample.WebApi.csproj` (web)
-  - `tests/GHLearning.SentrySample.WebApiTests/GHLearning.SentrySample.WebApiTests.csproj` (tests)
+  - `src/SampleSentry.WebApi/SampleSentry.WebApi.csproj` (web)
+  - `tests/SampleSentry.WebApiTests/SampleSentry.WebApiTests.csproj` (tests)
 
 ## Build and test
 

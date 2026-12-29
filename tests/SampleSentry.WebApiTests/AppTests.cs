@@ -1,12 +1,12 @@
 using System.Net;
 using System.Net.Http.Json;
 using CorrelationId;
-using GHLearning.SentrySample.WebApi;
-using GHLearning.SentrySample.WebApi.Controllers;
+using SampleSentry.WebApi;
+using SampleSentry.WebApi.Controllers;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Mvc.Testing;
 
-namespace GHLearning.SentrySample.WebApiTests;
+namespace SampleSentry.WebApiTests;
 
 public sealed class AppTests
 {

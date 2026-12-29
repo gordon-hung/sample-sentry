@@ -3,7 +3,7 @@ using System.Net.Sockets;
 using System.Reflection;
 using Microsoft.AspNetCore.Mvc;
 
-namespace GHLearning.SentrySample.WebApi.Controllers;
+namespace SampleSentry.WebApi.Controllers;
 
 [ApiController]
 [Route("api/[controller]")]

@@ -1,4 +1,4 @@
-﻿namespace GHLearning.SentrySample.WebApi;
+﻿namespace SampleSentry.WebApi;
 
 public class WeatherForecast
 {

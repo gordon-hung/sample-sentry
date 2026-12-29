@@ -2,7 +2,7 @@
 using CorrelationId;
 using CorrelationId.Abstractions;
 
-namespace GHLearning.SentrySample.WebApi.Middlewares;
+namespace SampleSentry.WebApi.Middlewares;
 
 
 public class CorrelationMiddleware(ICorrelationIdProvider correlationIdProvider, RequestDelegate next)

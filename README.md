@@ -1,6 +1,6 @@
-# ghlearning-sentry-sample
+# sample-sentry
 
-[![GitHub Actions](https://github.com/gordon-hung/ghlearning-sentry-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-sentry-sample/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-sentry-sample) [![codecov](https://codecov.io/github/gordon-hung/ghlearning-sentry-sample/graph/badge.svg)](https://codecov.io/github/gordon-hung/ghlearning-sentry-sample)
+[![GitHub Actions](https://github.com/gordon-hung/sample-sentry/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-sentry/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-sentry) [![codecov](https://codecov.io/github/gordon-hung/sample-sentry/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-sentry)
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -42,7 +42,7 @@ app.UseSentryTracing(); // enable Sentry tracing
   "DiagnosticLevel": "Warning",
   "TracesSampleRate": 1.0,
   "DefaultTags": {
-    "ServiceName": "ghlearning-sentry-sample-webapi-local",
+    "ServiceName": "sample-sentry-webapi-local",
     "Describe": "Gordon Hung Learning Sentry Sample"
   }
 }
@@ -51,7 +51,7 @@ app.UseSentryTracing(); // enable Sentry tracing
 ## Project structure
 
 ```
-src/GHLearning.SentrySample.WebApi
+src/SampleSentry.WebApi
 ├─ Controllers/        InfoController, WeatherForecastController
 ├─ Correlations/       CustomCorrelationIdProvider
 ├─ Middlewares/        CorrelationMiddleware, SentryMiddleware
@@ -65,7 +65,7 @@ Prerequisites: [.NET 11 SDK](https://dotnet.microsoft.com/download) and a Sentry
 ```bash
 dotnet build
 dotnet test
-dotnet run --project src/GHLearning.SentrySample.WebApi
+dotnet run --project src/SampleSentry.WebApi
 ```
 
 No Sentry project is needed for the tests: they never send events to Sentry.
